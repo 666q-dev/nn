@@ -1,0 +1,40 @@
+# Data and checkpoints must not be pushed to GitHub.
+data/
+raw/
+processed/
+pretrained/
+weights/
+saved_models/
+segmentation_results/
+visualization_results/
+exp/
+outputs/
+
+# Python/runtime artifacts.
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+build/
+dist/
+
+# Logs and local tools.
+*.log
+*.out
+.omx/
+.pytest_cache/
+.vscode/
+.idea/
+
+# Large model/data artifacts.
+*.pth
+*.pt
+*.ckpt
+*.npy
+*.npz
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
